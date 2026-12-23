@@ -1,0 +1,5 @@
+# Исходники в Windows-1251 с CRLF, как их хранит Delphi: git не должен их менять
+*.pas -text
+*.dpr -text
+*.dfm -text
+content/** -text

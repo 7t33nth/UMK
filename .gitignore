@@ -1,0 +1,11 @@
+*.dcu
+*.exe
+*.~*
+*.ddp
+*.dproj.local
+*.identcache
+*.dsk
+__history/
+__recovery/
+Win32/
+Win64/
